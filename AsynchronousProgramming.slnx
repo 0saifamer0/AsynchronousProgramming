@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="01_ThreadVsTask/01_ThreadVsTask.csproj" />
+  <Project Path="02_TaskReturnsValue/02_TaskReturnsValue.csproj" />
+  <Project Path="03_LongRunningTask/03_LongRunningTask.csproj" />
+  <Project Path="04_ExceptionPropagation/04_ExceptionPropagation.csproj" />
+  <Project Path="05_TaskContinuation/05_TaskContinuation.csproj" />
+  <Project Path="06_TaskDelay/06_TaskDelay.csproj" />
+  <Project Path="07_SyncVsAsync/07_SyncVsAsync.csproj" />
+  <Project Path="08_AsyncFunctions/08_AsyncFunctions.csproj" />
+  <Project Path="09_CancellationToken/09_CancellationToken.csproj" />
+  <Project Path="10_ReportProgress/10_ReportProgress.csproj" />
+  <Project Path="11_TaskCombinators/11_TaskCombinators.csproj" />
+  <Project Path="12_ConcurrencyAndParallelism/12_ConcurrencyAndParallelism.csproj" />
+</Solution>
